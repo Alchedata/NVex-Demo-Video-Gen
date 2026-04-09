@@ -1,0 +1,11 @@
+.playwright-mcp/
+.venv/
+.claude/
+.vscode/
+
+.env.local
+__pycache__/
+*.pyc
+
+full_tree.txt
+.DS_STORE/

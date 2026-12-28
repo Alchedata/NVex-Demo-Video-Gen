@@ -126,3 +126,7 @@ The default experience runs entirely in mock mode. Enter a brief, optionally add
 ruff check .
 python -c "from nvex.graph import build_graph; build_graph()"
 ```
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). The OpenSpec skill files in `.codex/skills/` come from the OpenSpec project and are marked MIT in their own headers.
